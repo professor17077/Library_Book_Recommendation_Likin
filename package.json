@@ -1,0 +1,12 @@
+{
+  "name": "library-book-suggestion-system",
+  "version": "1.0.0",
+  "description": "Responsive web app for searching books and getting personalized suggestions.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

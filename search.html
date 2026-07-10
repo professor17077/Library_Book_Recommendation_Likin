@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Books | Library Book Suggestion System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="search">
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Library Book Suggestion System home">
+        <span class="brand-mark">L</span>
+        <span>Library Suggest</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search</a>
+        <a href="recommendations.html">Recommended</a>
+      </nav>
+      <div class="top-actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">DM</button>
+        <button class="ghost-button" id="loginButton" type="button">Login</button>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="page-hero compact-hero">
+        <p class="eyebrow">Catalogue search</p>
+        <h1>Find your next book</h1>
+        <p class="hero-text">Search by title, author, genre, description, or tag. Results are ranked by relevance, rating, and popularity.</p>
+      </section>
+
+      <section class="filters-section" aria-label="Book filters">
+        <div class="filter-group">
+          <label for="searchInput">Search</label>
+          <input id="searchInput" type="search" placeholder="Title, author, genre, or tag">
+        </div>
+        <div class="filter-group">
+          <label for="genreFilter">Genre</label>
+          <select id="genreFilter"></select>
+        </div>
+        <div class="filter-group">
+          <label for="authorFilter">Author</label>
+          <select id="authorFilter"></select>
+        </div>
+        <div class="filter-group">
+          <label for="ratingFilter">Minimum rating</label>
+          <select id="ratingFilter">
+            <option value="0">Any rating</option>
+            <option value="4">4.0+</option>
+            <option value="4.3">4.3+</option>
+            <option value="4.5">4.5+</option>
+            <option value="4.7">4.7+</option>
+          </select>
+        </div>
+        <button class="primary-button" id="searchButton" type="button">Search</button>
+        <button class="ghost-button" id="resetFilters" type="button">Reset</button>
+      </section>
+
+      <section class="section-block" aria-labelledby="resultsTitle">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Live results</p>
+            <h2 id="resultsTitle">Search Results</h2>
+          </div>
+          <span class="result-count" id="resultCount">0 results</span>
+        </div>
+        <div class="book-grid" id="bookResults"></div>
+      </section>
+
+      <section class="section-block" aria-labelledby="searchRecommendTitle">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Based on this search</p>
+            <h2 id="searchRecommendTitle">Recommended Matches</h2>
+          </div>
+        </div>
+        <div id="searchRecommendations" class="recommend-list wide-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="auth-dialog" id="authDialog">
+    <form method="dialog" class="auth-card">
+      <button class="icon-button close-button" value="cancel" aria-label="Close login dialog">X</button>
+      <p class="eyebrow">Reader profile</p>
+      <h2>Login or sign up</h2>
+      <label>Name<input id="nameInput" type="text" placeholder="Your name"></label>
+      <label>Email<input id="emailInput" type="email" placeholder="reader@example.com"></label>
+      <button class="primary-button" id="saveProfile" value="default" type="submit">Save profile</button>
+    </form>
+  </dialog>
+
+  <script src="main.js"></script>
+</body>
+</html>

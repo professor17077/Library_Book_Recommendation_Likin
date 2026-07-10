@@ -1,0 +1,722 @@
+[
+  {
+    "id": 1,
+    "title": "The Midnight Library",
+    "author": "Matt Haig",
+    "genre": "Fiction",
+    "rating": 4.2,
+    "popularity": 96,
+    "description": "Between life and death, Nora Seed discovers a library of possible lives and learns what really makes a life worth living.",
+    "tags": ["reflective", "life choices", "emotional"]
+  },
+  {
+    "id": 2,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "genre": "Self Help",
+    "rating": 4.8,
+    "popularity": 99,
+    "description": "A practical guide to building better habits through tiny, repeatable improvements and systems that make progress easier.",
+    "tags": ["productivity", "habits", "growth"]
+  },
+  {
+    "id": 3,
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "genre": "Science Fiction",
+    "rating": 4.7,
+    "popularity": 94,
+    "description": "A lone astronaut wakes with no memory and must solve an impossible science problem to save Earth.",
+    "tags": ["space", "science", "adventure"]
+  },
+  {
+    "id": 4,
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "genre": "Fantasy",
+    "rating": 4.6,
+    "popularity": 95,
+    "description": "Bilbo Baggins leaves his quiet home for a journey of treasure, courage, dragons, and unlikely friendship.",
+    "tags": ["quest", "classic", "adventure"]
+  },
+  {
+    "id": 5,
+    "title": "Educated",
+    "author": "Tara Westover",
+    "genre": "Memoir",
+    "rating": 4.5,
+    "popularity": 90,
+    "description": "A powerful memoir about growing up isolated from formal education and fighting for knowledge and self-definition.",
+    "tags": ["resilience", "education", "identity"]
+  },
+  {
+    "id": 6,
+    "title": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "genre": "Thriller",
+    "rating": 4.1,
+    "popularity": 89,
+    "description": "A psychotherapist becomes obsessed with uncovering why a famous painter stopped speaking after a shocking crime.",
+    "tags": ["mystery", "psychological", "twist"]
+  },
+  {
+    "id": 7,
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "genre": "History",
+    "rating": 4.6,
+    "popularity": 97,
+    "description": "A sweeping look at how Homo sapiens came to dominate the planet through biology, culture, myth, and cooperation.",
+    "tags": ["civilization", "anthropology", "big history"]
+  },
+  {
+    "id": 8,
+    "title": "Where the Crawdads Sing",
+    "author": "Delia Owens",
+    "genre": "Fiction",
+    "rating": 4.4,
+    "popularity": 92,
+    "description": "A lyrical coming-of-age mystery about a girl growing up alone in the marshes of North Carolina.",
+    "tags": ["nature", "mystery", "coming of age"]
+  },
+  {
+    "id": 9,
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "genre": "Science Fiction",
+    "rating": 4.5,
+    "popularity": 93,
+    "description": "Politics, ecology, prophecy, and survival collide on Arrakis, the desert planet that controls the galaxy's most precious resource.",
+    "tags": ["desert", "empire", "politics"]
+  },
+  {
+    "id": 10,
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "genre": "Fiction",
+    "rating": 4.0,
+    "popularity": 91,
+    "description": "A shepherd follows a dream across the desert and discovers that the search itself changes the seeker.",
+    "tags": ["journey", "dreams", "wisdom"]
+  },
+  {
+    "id": 11,
+    "title": "Becoming",
+    "author": "Michelle Obama",
+    "genre": "Memoir",
+    "rating": 4.7,
+    "popularity": 93,
+    "description": "A candid memoir about family, ambition, public life, and the personal story behind a historic First Lady.",
+    "tags": ["leadership", "identity", "inspiration"]
+  },
+  {
+    "id": 12,
+    "title": "The Name of the Wind",
+    "author": "Patrick Rothfuss",
+    "genre": "Fantasy",
+    "rating": 4.5,
+    "popularity": 88,
+    "description": "A gifted musician and magician recounts the truth behind his legend, from tragedy to the university and beyond.",
+    "tags": ["magic", "music", "legend"]
+  },
+  {
+    "id": 13,
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "genre": "Finance",
+    "rating": 4.6,
+    "popularity": 92,
+    "description": "Short lessons on wealth, behavior, risk, greed, and the strange ways people think about money.",
+    "tags": ["money", "behavior", "investing"]
+  },
+  {
+    "id": 14,
+    "title": "Gone Girl",
+    "author": "Gillian Flynn",
+    "genre": "Thriller",
+    "rating": 4.1,
+    "popularity": 87,
+    "description": "A missing wife, a suspicious husband, and a media storm unravel into a sharp psychological thriller.",
+    "tags": ["crime", "marriage", "twist"]
+  },
+  {
+    "id": 15,
+    "title": "Braiding Sweetgrass",
+    "author": "Robin Wall Kimmerer",
+    "genre": "Nature",
+    "rating": 4.8,
+    "popularity": 86,
+    "description": "An elegant blend of Indigenous wisdom, botany, and essays about reciprocity with the living world.",
+    "tags": ["ecology", "essays", "wisdom"]
+  },
+  {
+    "id": 16,
+    "title": "The Lean Startup",
+    "author": "Eric Ries",
+    "genre": "Business",
+    "rating": 4.2,
+    "popularity": 84,
+    "description": "A modern startup playbook for testing ideas, learning quickly, and building products through validated learning.",
+    "tags": ["startup", "product", "experiments"]
+  },
+  {
+    "id": 17,
+    "title": "Circe",
+    "author": "Madeline Miller",
+    "genre": "Fantasy",
+    "rating": 4.4,
+    "popularity": 89,
+    "description": "The mythic witch Circe tells her own story of exile, power, motherhood, and transformation.",
+    "tags": ["mythology", "gods", "literary"]
+  },
+  {
+    "id": 18,
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "genre": "Science",
+    "rating": 4.3,
+    "popularity": 85,
+    "description": "A landmark introduction to cosmology, black holes, time, and the deepest questions about the universe.",
+    "tags": ["physics", "cosmos", "time"]
+  },
+  {
+    "id": 19,
+    "title": "The Thursday Murder Club",
+    "author": "Richard Osman",
+    "genre": "Mystery",
+    "rating": 4.2,
+    "popularity": 82,
+    "description": "Four retirement-village friends investigate a real murder with wit, warmth, and surprising skill.",
+    "tags": ["cozy", "crime", "friendship"]
+  },
+  {
+    "id": 20,
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "genre": "Self Help",
+    "rating": 4.4,
+    "popularity": 88,
+    "description": "A focused argument for protecting attention and doing demanding, meaningful work in a distracted world.",
+    "tags": ["focus", "productivity", "work"]
+  },
+  {
+    "id": 21,
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "genre": "Classic",
+    "rating": 4.5,
+    "popularity": 90,
+    "description": "Elizabeth Bennet and Mr. Darcy spar through manners, pride, family pressure, and one of literature's best-loved romances.",
+    "tags": ["romance", "society", "classic"]
+  },
+  {
+    "id": 22,
+    "title": "The Book Thief",
+    "author": "Markus Zusak",
+    "genre": "Historical Fiction",
+    "rating": 4.6,
+    "popularity": 91,
+    "description": "In Nazi Germany, a young girl steals books and shares stories while war reshapes every life around her.",
+    "tags": ["war", "books", "coming of age"]
+  },
+  {
+    "id": 23,
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "genre": "Classic",
+    "rating": 4.7,
+    "popularity": 96,
+    "description": "A young girl witnesses courage and injustice in a small Southern town as her father defends a wrongly accused man.",
+    "tags": ["justice", "family", "classic"]
+  },
+  {
+    "id": 24,
+    "title": "1984",
+    "author": "George Orwell",
+    "genre": "Dystopian",
+    "rating": 4.6,
+    "popularity": 95,
+    "description": "A chilling vision of surveillance, propaganda, and resistance inside a totalitarian state.",
+    "tags": ["politics", "surveillance", "classic"]
+  },
+  {
+    "id": 25,
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "genre": "Classic",
+    "rating": 4.1,
+    "popularity": 88,
+    "description": "A glittering portrait of ambition, longing, wealth, and disillusionment in Jazz Age America.",
+    "tags": ["wealth", "dreams", "society"]
+  },
+  {
+    "id": 26,
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "genre": "Classic",
+    "rating": 3.9,
+    "popularity": 82,
+    "description": "Holden Caulfield wanders New York while wrestling with grief, alienation, and growing up.",
+    "tags": ["coming of age", "identity", "youth"]
+  },
+  {
+    "id": 27,
+    "title": "The Fellowship of the Ring",
+    "author": "J.R.R. Tolkien",
+    "genre": "Fantasy",
+    "rating": 4.7,
+    "popularity": 94,
+    "description": "A quiet hobbit begins a perilous quest to carry a powerful ring away from the forces that seek it.",
+    "tags": ["quest", "friendship", "epic"]
+  },
+  {
+    "id": 28,
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "author": "J.K. Rowling",
+    "genre": "Fantasy",
+    "rating": 4.7,
+    "popularity": 98,
+    "description": "An orphan discovers a hidden magical world, a school of wizardry, and the first clues to his past.",
+    "tags": ["magic", "school", "adventure"]
+  },
+  {
+    "id": 29,
+    "title": "The Way of Kings",
+    "author": "Brandon Sanderson",
+    "genre": "Fantasy",
+    "rating": 4.8,
+    "popularity": 87,
+    "description": "Knights, storms, politics, and broken heroes collide in the opening of an ambitious epic fantasy saga.",
+    "tags": ["epic", "magic", "war"]
+  },
+  {
+    "id": 30,
+    "title": "Mistborn",
+    "author": "Brandon Sanderson",
+    "genre": "Fantasy",
+    "rating": 4.6,
+    "popularity": 86,
+    "description": "A street thief joins a daring crew planning to overthrow a seemingly immortal ruler.",
+    "tags": ["heist", "magic", "rebellion"]
+  },
+  {
+    "id": 31,
+    "title": "The Left Hand of Darkness",
+    "author": "Ursula K. Le Guin",
+    "genre": "Science Fiction",
+    "rating": 4.3,
+    "popularity": 78,
+    "description": "An envoy travels across an icy world while learning how culture, gender, and trust shape diplomacy.",
+    "tags": ["culture", "planet", "diplomacy"]
+  },
+  {
+    "id": 32,
+    "title": "Neuromancer",
+    "author": "William Gibson",
+    "genre": "Science Fiction",
+    "rating": 4.2,
+    "popularity": 81,
+    "description": "A washed-up hacker is pulled into a dangerous job that helped define cyberpunk fiction.",
+    "tags": ["cyberpunk", "technology", "heist"]
+  },
+  {
+    "id": 33,
+    "title": "Ender's Game",
+    "author": "Orson Scott Card",
+    "genre": "Science Fiction",
+    "rating": 4.4,
+    "popularity": 89,
+    "description": "A gifted child is trained through brutal games to command humanity's defense against an alien threat.",
+    "tags": ["strategy", "space", "war"]
+  },
+  {
+    "id": 34,
+    "title": "Foundation",
+    "author": "Isaac Asimov",
+    "genre": "Science Fiction",
+    "rating": 4.3,
+    "popularity": 84,
+    "description": "A mathematician predicts the collapse of a galactic empire and creates a plan to shorten the dark age.",
+    "tags": ["empire", "future", "strategy"]
+  },
+  {
+    "id": 35,
+    "title": "The Martian",
+    "author": "Andy Weir",
+    "genre": "Science Fiction",
+    "rating": 4.7,
+    "popularity": 92,
+    "description": "A stranded astronaut uses science, humor, and stubbornness to survive alone on Mars.",
+    "tags": ["mars", "science", "survival"]
+  },
+  {
+    "id": 36,
+    "title": "Ready Player One",
+    "author": "Ernest Cline",
+    "genre": "Science Fiction",
+    "rating": 4.2,
+    "popularity": 83,
+    "description": "A teenager searches a vast virtual world for clues that could change his life and society.",
+    "tags": ["virtual reality", "games", "quest"]
+  },
+  {
+    "id": 37,
+    "title": "The Girl with the Dragon Tattoo",
+    "author": "Stieg Larsson",
+    "genre": "Thriller",
+    "rating": 4.2,
+    "popularity": 87,
+    "description": "A journalist and a brilliant hacker investigate a decades-old disappearance tied to a wealthy family.",
+    "tags": ["crime", "hacker", "investigation"]
+  },
+  {
+    "id": 38,
+    "title": "The Da Vinci Code",
+    "author": "Dan Brown",
+    "genre": "Thriller",
+    "rating": 3.9,
+    "popularity": 90,
+    "description": "A symbologist races through art, codes, and conspiracies after a murder in the Louvre.",
+    "tags": ["codes", "conspiracy", "mystery"]
+  },
+  {
+    "id": 39,
+    "title": "Big Little Lies",
+    "author": "Liane Moriarty",
+    "genre": "Mystery",
+    "rating": 4.2,
+    "popularity": 80,
+    "description": "Secrets among parents at a coastal school build toward a shocking death at a fundraiser.",
+    "tags": ["secrets", "family", "crime"]
+  },
+  {
+    "id": 40,
+    "title": "The Guest List",
+    "author": "Lucy Foley",
+    "genre": "Mystery",
+    "rating": 4.0,
+    "popularity": 79,
+    "description": "A glamorous island wedding turns deadly as old resentments and hidden motives surface.",
+    "tags": ["island", "wedding", "crime"]
+  },
+  {
+    "id": 41,
+    "title": "In the Woods",
+    "author": "Tana French",
+    "genre": "Mystery",
+    "rating": 4.1,
+    "popularity": 75,
+    "description": "A detective investigates a child's murder near the woods where his own childhood trauma began.",
+    "tags": ["detective", "psychological", "crime"]
+  },
+  {
+    "id": 42,
+    "title": "The Shining",
+    "author": "Stephen King",
+    "genre": "Horror",
+    "rating": 4.5,
+    "popularity": 88,
+    "description": "A family isolated in a haunted hotel faces madness, supernatural dread, and buried violence.",
+    "tags": ["hotel", "supernatural", "psychological"]
+  },
+  {
+    "id": 43,
+    "title": "Mexican Gothic",
+    "author": "Silvia Moreno-Garcia",
+    "genre": "Horror",
+    "rating": 4.0,
+    "popularity": 76,
+    "description": "A socialite visits a decaying mountain mansion and uncovers a sinister family legacy.",
+    "tags": ["gothic", "mansion", "secrets"]
+  },
+  {
+    "id": 44,
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "genre": "Horror",
+    "rating": 4.1,
+    "popularity": 83,
+    "description": "Letters, diaries, and newspaper clippings reveal the hunt for Count Dracula across Europe.",
+    "tags": ["vampire", "classic", "gothic"]
+  },
+  {
+    "id": 45,
+    "title": "The Seven Husbands of Evelyn Hugo",
+    "author": "Taylor Jenkins Reid",
+    "genre": "Romance",
+    "rating": 4.6,
+    "popularity": 91,
+    "description": "An aging film icon finally tells the truth about her loves, ambition, fame, and hidden heartbreak.",
+    "tags": ["fame", "love", "identity"]
+  },
+  {
+    "id": 46,
+    "title": "Beach Read",
+    "author": "Emily Henry",
+    "genre": "Romance",
+    "rating": 4.1,
+    "popularity": 82,
+    "description": "Two rival writers swap genres for the summer and discover more than a cure for writer's block.",
+    "tags": ["writers", "summer", "love"]
+  },
+  {
+    "id": 47,
+    "title": "Red, White and Royal Blue",
+    "author": "Casey McQuiston",
+    "genre": "Romance",
+    "rating": 4.2,
+    "popularity": 84,
+    "description": "A public rivalry between a president's son and a prince becomes a complicated secret romance.",
+    "tags": ["politics", "royalty", "love"]
+  },
+  {
+    "id": 48,
+    "title": "Me Before You",
+    "author": "Jojo Moyes",
+    "genre": "Romance",
+    "rating": 4.3,
+    "popularity": 85,
+    "description": "A caregiver and a wealthy quadriplegic man change each other's lives in an emotional love story.",
+    "tags": ["emotional", "caregiving", "love"]
+  },
+  {
+    "id": 49,
+    "title": "The Nightingale",
+    "author": "Kristin Hannah",
+    "genre": "Historical Fiction",
+    "rating": 4.7,
+    "popularity": 90,
+    "description": "Two sisters in occupied France resist war in different ways while fighting for survival and family.",
+    "tags": ["war", "sisters", "resistance"]
+  },
+  {
+    "id": 50,
+    "title": "All the Light We Cannot See",
+    "author": "Anthony Doerr",
+    "genre": "Historical Fiction",
+    "rating": 4.5,
+    "popularity": 88,
+    "description": "A blind French girl and a German boy are drawn through the devastation of World War II.",
+    "tags": ["war", "radio", "survival"]
+  },
+  {
+    "id": 51,
+    "title": "The Help",
+    "author": "Kathryn Stockett",
+    "genre": "Historical Fiction",
+    "rating": 4.5,
+    "popularity": 86,
+    "description": "Women in 1960s Mississippi risk their safety to tell the truth about work, race, and dignity.",
+    "tags": ["civil rights", "friendship", "courage"]
+  },
+  {
+    "id": 52,
+    "title": "The Pillars of the Earth",
+    "author": "Ken Follett",
+    "genre": "Historical Fiction",
+    "rating": 4.4,
+    "popularity": 81,
+    "description": "A sweeping medieval saga follows builders, nobles, monks, and ambition around a cathedral's creation.",
+    "tags": ["medieval", "architecture", "power"]
+  },
+  {
+    "id": 53,
+    "title": "Born a Crime",
+    "author": "Trevor Noah",
+    "genre": "Memoir",
+    "rating": 4.7,
+    "popularity": 89,
+    "description": "Trevor Noah recounts childhood in apartheid South Africa with sharp humor, pain, and love for his mother.",
+    "tags": ["humor", "family", "identity"]
+  },
+  {
+    "id": 54,
+    "title": "The Glass Castle",
+    "author": "Jeannette Walls",
+    "genre": "Memoir",
+    "rating": 4.3,
+    "popularity": 82,
+    "description": "A memoir of an unconventional, chaotic childhood and the resilience required to move beyond it.",
+    "tags": ["family", "resilience", "childhood"]
+  },
+  {
+    "id": 55,
+    "title": "When Breath Becomes Air",
+    "author": "Paul Kalanithi",
+    "genre": "Memoir",
+    "rating": 4.6,
+    "popularity": 87,
+    "description": "A neurosurgeon facing terminal illness reflects on medicine, mortality, meaning, and love.",
+    "tags": ["medicine", "mortality", "meaning"]
+  },
+  {
+    "id": 56,
+    "title": "Can't Hurt Me",
+    "author": "David Goggins",
+    "genre": "Self Help",
+    "rating": 4.5,
+    "popularity": 86,
+    "description": "A story of extreme discipline, mental toughness, and pushing past perceived limits.",
+    "tags": ["discipline", "mindset", "resilience"]
+  },
+  {
+    "id": 57,
+    "title": "The 7 Habits of Highly Effective People",
+    "author": "Stephen R. Covey",
+    "genre": "Self Help",
+    "rating": 4.4,
+    "popularity": 88,
+    "description": "A principle-centered framework for personal effectiveness, leadership, and long-term growth.",
+    "tags": ["leadership", "habits", "growth"]
+  },
+  {
+    "id": 58,
+    "title": "Think and Grow Rich",
+    "author": "Napoleon Hill",
+    "genre": "Self Help",
+    "rating": 4.0,
+    "popularity": 80,
+    "description": "A classic success manual about desire, persistence, planning, and belief.",
+    "tags": ["success", "mindset", "wealth"]
+  },
+  {
+    "id": 59,
+    "title": "Zero to One",
+    "author": "Peter Thiel",
+    "genre": "Business",
+    "rating": 4.2,
+    "popularity": 82,
+    "description": "A startup manifesto about building new things, finding monopolies, and thinking independently.",
+    "tags": ["startup", "innovation", "strategy"]
+  },
+  {
+    "id": 60,
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "genre": "Business",
+    "rating": 4.1,
+    "popularity": 79,
+    "description": "Research-backed lessons on how companies move from competent performance to enduring excellence.",
+    "tags": ["leadership", "strategy", "companies"]
+  },
+  {
+    "id": 61,
+    "title": "Start with Why",
+    "author": "Simon Sinek",
+    "genre": "Business",
+    "rating": 4.1,
+    "popularity": 81,
+    "description": "A leadership book about using purpose to inspire action, loyalty, and clearer decisions.",
+    "tags": ["leadership", "purpose", "communication"]
+  },
+  {
+    "id": 62,
+    "title": "The Intelligent Investor",
+    "author": "Benjamin Graham",
+    "genre": "Finance",
+    "rating": 4.5,
+    "popularity": 84,
+    "description": "A foundational investing classic about value, discipline, margin of safety, and long-term thinking.",
+    "tags": ["investing", "value", "discipline"]
+  },
+  {
+    "id": 63,
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert T. Kiyosaki",
+    "genre": "Finance",
+    "rating": 4.2,
+    "popularity": 87,
+    "description": "A personal finance book contrasting different attitudes toward assets, work, and wealth-building.",
+    "tags": ["money", "wealth", "mindset"]
+  },
+  {
+    "id": 64,
+    "title": "A Random Walk Down Wall Street",
+    "author": "Burton G. Malkiel",
+    "genre": "Finance",
+    "rating": 4.3,
+    "popularity": 76,
+    "description": "An accessible guide to markets, indexing, risk, and evidence-based investing.",
+    "tags": ["markets", "indexing", "investing"]
+  },
+  {
+    "id": 65,
+    "title": "The Immortal Life of Henrietta Lacks",
+    "author": "Rebecca Skloot",
+    "genre": "Science",
+    "rating": 4.6,
+    "popularity": 84,
+    "description": "The story of the woman behind HeLa cells and the ethical questions surrounding medical research.",
+    "tags": ["medicine", "ethics", "biology"]
+  },
+  {
+    "id": 66,
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "genre": "Science",
+    "rating": 4.7,
+    "popularity": 83,
+    "description": "A poetic journey through astronomy, human curiosity, and our place in the universe.",
+    "tags": ["cosmos", "astronomy", "wonder"]
+  },
+  {
+    "id": 67,
+    "title": "The Gene",
+    "author": "Siddhartha Mukherjee",
+    "genre": "Science",
+    "rating": 4.5,
+    "popularity": 78,
+    "description": "A history of genetics, inheritance, identity, and the scientific search to understand heredity.",
+    "tags": ["genetics", "medicine", "history"]
+  },
+  {
+    "id": 68,
+    "title": "The Wright Brothers",
+    "author": "David McCullough",
+    "genre": "History",
+    "rating": 4.3,
+    "popularity": 75,
+    "description": "A detailed account of the brothers whose curiosity and persistence helped make powered flight real.",
+    "tags": ["aviation", "innovation", "biography"]
+  },
+  {
+    "id": 69,
+    "title": "1776",
+    "author": "David McCullough",
+    "genre": "History",
+    "rating": 4.4,
+    "popularity": 77,
+    "description": "A vivid account of the year that tested George Washington and the American Revolution.",
+    "tags": ["revolution", "war", "leadership"]
+  },
+  {
+    "id": 70,
+    "title": "Guns, Germs, and Steel",
+    "author": "Jared Diamond",
+    "genre": "History",
+    "rating": 4.0,
+    "popularity": 80,
+    "description": "A broad argument about geography, agriculture, disease, and the uneven paths of human societies.",
+    "tags": ["civilization", "geography", "anthropology"]
+  },
+  {
+    "id": 71,
+    "title": "Walden",
+    "author": "Henry David Thoreau",
+    "genre": "Nature",
+    "rating": 4.0,
+    "popularity": 70,
+    "description": "A reflective account of simple living, nature, solitude, and self-reliance near Walden Pond.",
+    "tags": ["solitude", "nature", "philosophy"]
+  },
+  {
+    "id": 72,
+    "title": "The Hidden Life of Trees",
+    "author": "Peter Wohlleben",
+    "genre": "Nature",
+    "rating": 4.4,
+    "popularity": 78,
+    "description": "An inviting look at how trees communicate, cooperate, and form complex forest communities.",
+    "tags": ["forest", "ecology", "science"]
+  }
+]

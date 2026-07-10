@@ -1,0 +1,97 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Book Suggestion System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Library Book Suggestion System home">
+        <span class="brand-mark">L</span>
+        <span>Library Suggest</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search</a>
+        <a href="recommendations.html">Recommended</a>
+      </nav>
+      <div class="top-actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">DM</button>
+        <button class="ghost-button" id="loginButton" type="button">Login</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Smart discovery for every reader</p>
+          <h1>Library Book Suggestion System</h1>
+          <p class="hero-text">Search a responsive digital library, rate books you enjoy, and get fast personalized suggestions powered by genre, tags, popularity, and your reading profile.</p>
+          <div class="search-panel">
+            <label class="search-box" for="heroSearchInput">
+              <span>Search</span>
+              <input id="heroSearchInput" type="search" placeholder="Search books, authors, or genres" autocomplete="off">
+            </label>
+            <button class="primary-button" id="heroSearchButton" type="button">Search</button>
+          </div>
+          <div class="quick-stats" aria-label="Library statistics">
+            <span><strong id="bookCount">0</strong> books</span>
+            <span><strong id="genreCount">0</strong> genres</span>
+            <span><strong id="favoriteCount">0</strong> saved</span>
+          </div>
+        </div>
+
+        <div class="library-stage" aria-label="3D library interface">
+          <div class="stage-glow"></div>
+          <div class="shelf-3d" id="shelf3d"></div>
+        </div>
+      </section>
+
+      <section class="section-block" aria-labelledby="featuredTitle">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Popular picks</p>
+            <h2 id="featuredTitle">Featured Books</h2>
+          </div>
+          <a class="text-link" href="search.html">Browse all</a>
+        </div>
+        <div class="book-grid" id="featuredBooks"></div>
+      </section>
+
+      <section class="details-layout" aria-labelledby="homeRecommendTitle">
+        <article class="details-panel intro-panel">
+          <p class="eyebrow">Recommendation engine</p>
+          <h2>Fast, personal, and explainable</h2>
+          <p class="muted">The engine scores books from cached search indexes, your saved books, likes, ratings, matching genres, matching tags, author affinity, public rating, and popularity.</p>
+          <a class="primary-link" href="recommendations.html">View recommendations</a>
+        </article>
+        <aside class="recommend-panel" aria-labelledby="homeRecommendTitle">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">Personalized</p>
+              <h2 id="homeRecommendTitle">Recommended for You</h2>
+            </div>
+          </div>
+          <div id="homeRecommendations" class="recommend-list"></div>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="auth-dialog" id="authDialog">
+    <form method="dialog" class="auth-card">
+      <button class="icon-button close-button" value="cancel" aria-label="Close login dialog">X</button>
+      <p class="eyebrow">Reader profile</p>
+      <h2>Login or sign up</h2>
+      <label>Name<input id="nameInput" type="text" placeholder="Your name"></label>
+      <label>Email<input id="emailInput" type="email" placeholder="reader@example.com"></label>
+      <button class="primary-button" id="saveProfile" value="default" type="submit">Save profile</button>
+    </form>
+  </dialog>
+
+  <script src="main.js"></script>
+</body>
+</html>

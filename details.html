@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Details | Library Book Suggestion System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="details">
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Library Book Suggestion System home">
+        <span class="brand-mark">L</span>
+        <span>Library Suggest</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search</a>
+        <a href="recommendations.html">Recommended</a>
+      </nav>
+      <div class="top-actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">DM</button>
+        <button class="ghost-button" id="loginButton" type="button">Login</button>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="details-layout page-details" aria-labelledby="detailsTitle">
+        <article class="details-panel" id="bookDetails">
+          <p class="eyebrow">Selected book</p>
+          <h1 id="detailsTitle" class="details-title">Loading book</h1>
+          <p class="muted">Loading details from the library dataset.</p>
+        </article>
+
+        <aside class="recommend-panel" aria-labelledby="detailsRecommendTitle">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">Similar picks</p>
+              <h2 id="detailsRecommendTitle">You may also like</h2>
+            </div>
+          </div>
+          <div id="detailsRecommendations" class="recommend-list"></div>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="auth-dialog" id="authDialog">
+    <form method="dialog" class="auth-card">
+      <button class="icon-button close-button" value="cancel" aria-label="Close login dialog">X</button>
+      <p class="eyebrow">Reader profile</p>
+      <h2>Login or sign up</h2>
+      <label>Name<input id="nameInput" type="text" placeholder="Your name"></label>
+      <label>Email<input id="emailInput" type="email" placeholder="reader@example.com"></label>
+      <button class="primary-button" id="saveProfile" value="default" type="submit">Save profile</button>
+    </form>
+  </dialog>
+
+  <script src="main.js"></script>
+</body>
+</html>
